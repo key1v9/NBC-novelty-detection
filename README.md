@@ -38,7 +38,7 @@ NBC-novelty-detection/
 
 ```bash
 # Clone the repository
-git clone https://github.com/EESI/NBC-novelty-detection.git
+git clone https://github.com/key1v9/NBC-novelty-detection.git
 cd NBC-novelty-detection
 
 # Install Python dependencies
