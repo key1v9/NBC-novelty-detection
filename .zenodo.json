@@ -1,0 +1,7 @@
+{
+  "title": "key1v9/NBC-novelty-detection: NBC++ for Out-of-Distribution Detection of Novel Taxa",
+  "description": "This repository contains the code and analysis pipeline for evaluating the Naïve Bayes Classifier++ (NBC++) as an out-of-distribution (OOD) detector for novel taxa in metagenomic classification.",
+  "upload_type": "software",
+  "creators": [{ "name": "Ramjattun, Keyush" }],
+  "license": "MIT"
+}
